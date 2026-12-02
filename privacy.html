@@ -10,9 +10,9 @@
 <header class="sign"><a href="./"><span class="bullet">b</span> bike lanes</a></header>
 <main>
 <h1>privacy</h1>
-<p class="meta">Effective October 11, 2026 · Lucker Dogs LLC</p>
+<p class="meta">Effective December 1, 2026 · Lucker Dogs LLC</p>
 
-<p>bike lanes has no accounts, no ads, no analytics, and no tracking. Your rides, saved places, and settings stay on your phone. To build a route, the app has to send the points you're routing between to a routing server. This page explains exactly what leaves your phone and why.</p>
+<p>bike lanes has no accounts, no ads, no third-party analytics, and no tracking. Your rides, saved places, and settings stay on your phone. To build a route, the app has to send the points you're routing between to a routing server. This page explains exactly what leaves your phone and why.</p>
 
 <h2>what leaves your phone</h2>
 <table>
@@ -21,21 +21,24 @@
 <tr><td>The route's shape</td><td>Valhalla, run by FOSSGIS e.V. (valhalla1.openstreetmap.de)</td><td>To look up street names for turn-by-turn directions</td></tr>
 <tr><td>The area of map you're looking at, if you turn on the bike network layer</td><td>Public Overpass API servers for OpenStreetMap</td><td>To draw nearby protected lanes and trails</td></tr>
 <tr><td>Search text and the map area</td><td>Apple Maps</td><td>Place search, addresses and the base map, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a></td></tr>
+<tr><td>Only if you rate a route: your rating, any reasons or note you add, the ride's distance, time and % protected, and the route you rode with the first and last 150 m cut off</td><td>The bike lanes server</td><td>To find and fix bad routes</td></tr>
+<tr><td>Only if you report a spot during a ride: what's wrong (blocked, bad turn, no lane, other) and where</td><td>The bike lanes server, after the ride ends</td><td>To find and fix problems on the map and in routing</td></tr>
+<tr><td>Only if you tap Send feedback: the email you write, plus the app version, iOS version and iPhone model</td><td>Us, by email from your own Mail app</td><td>To answer you</td></tr>
 </table>
 
-<p>None of these requests includes your name, an account, a device identifier, or an advertising identifier. Like any web server, these servers see the IP address the request came from. Our own server keeps standard web logs, including IP address and request, for up to 14 days to keep the service running and stop abuse, then deletes them. We don't combine them with anything else.</p>
+<p>None of these requests includes your name, an account, a device identifier, or an advertising identifier. Like any web server, these servers see the IP address the request came from. Our own server keeps standard web logs, including IP address and request, for up to 14 days to keep the service running and stop abuse, then deletes them. We also count from them how much the app is used each day (for example, how many routes were requested and from how many addresses); only the totals are kept, never IP addresses. Each routing request says whether it was made while planning or during a ride, which is all the app adds for this. Ratings and spot reports are kept without an IP address or anything else that identifies you. We don't combine any of this with anything else.</p>
 
 <h2>what stays on your phone</h2>
 <p>Your ride history (GPS tracks, times, speeds), saved places such as Home and Work, saved rides, and settings are stored only on your device. We can't see them. Deleting the app deletes them. GPX files you export go wherever you send them.</p>
 
 <h2>location</h2>
-<p>bike lanes uses your location to start routes from where you are and to guide you during a ride. With your permission it keeps using location while the screen is locked, but only during a ride you started; it stops when the ride ends. Your live location is never sent anywhere during a ride. If you go off route, the app sends your current position to the routing server to get a new route, the same as planning one.</p>
+<p>bike lanes uses your location to start routes from where you are and to guide you during a ride. With your permission it keeps using location while the screen is locked, but only during a ride you started; it stops when the ride ends. Your live location is never sent anywhere during a ride. If you report a spot, its location is sent once the ride ends. If you go off route, the app sends your current position to the routing server to get a new route, the same as planning one.</p>
 
 <h2>what we don't do</h2>
 <ul>
 <li>No selling or sharing of data with advertisers or data brokers.</li>
 <li>No tracking across other apps or websites.</li>
-<li>No analytics or crash-reporting services in the app.</li>
+<li>No third-party analytics or crash-reporting services in the app.</li>
 </ul>
 
 <h2>children</h2>
